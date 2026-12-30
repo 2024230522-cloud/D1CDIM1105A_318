@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+ 	<meta charset="utf-8">
+ 	<meta name="viewport"content="width=device, initial-scale=1">
+ 	<title>Animal Rescue</title>
+<style>
+	body{
+		font-family: arial, sans-serif;
+		background-color: whitesmoke;
+		margin: 0;
+		padding: 30px;
+	}
+	.container{
+		background-color: dimgrey;
+		max-width: 550px;
+		margin: 20px auto;
+		padding: 30px;
+		border-radius: 12px;
+		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	}
+	h2{
+		text-align: center;
+		color: black;
+		margin-bottom: 10px;
+		font-size: 30px;
+	}
+	.description{
+        text-align: center;
+        color: solid grey;
+        font-size: 12px;
+        margin-bottom: 25px;
+    }    
+	label {
+		font-weight: bold;
+		color: ghostwhite;
+		display: block;
+		margin-top: 15px;
+		margin-bottom: 8px;
+	}
+	input[type="text"],
+	input[type="email"],
+	input[type="number"],
+	input[type="date"],
+	select,
+	textarea{
+		width: 100%;
+		padding: 12px;
+		margin-top: 5px;
+		border: 1px solid saddlebrown;
+		border-radius: 6px;
+		box-sizing: border-box;
+		font-size: 14px;
+	}
+	textarea {
+		resize: vertical;
+	}
+	input[type="radio"],
+	input[type="checkbox"],
+	    margin-right: 8px;
+	    accent-color: dimgrey;
+	}
+	.options {
+		margin-top: 8px;
+		line-height: 2;
+		color: lightgray;
+        font-size: 11px;
+	}
+	.options label{
+		display: inline;
+		font-weight: normal;
+		margin-right: 12px;
+	}
+	input: focus,
+	select: focus,
+	textarea: focus{
+		outline: none;
+		border-color: saddlebrown;
+		box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+	}
+	button{
+		padding: 12px 20px;
+		border: none;
+		border-radius: 6px;
+		cursor: pointer;
+		font-size: 14px;
+		font-weight: bold;
+		margin-top: 15px;
+	}
+	button [type="submit"]{
+		background-color: whitesmoke;
+		color: white;
+	}
+	button [type="submit"] : hover{
+		background-color: whitesmoke;
+	}
+	button [type="reset"] {
+		background-color: whitesmoke;
+		color: white;
+		margin-left: 8px;
+	}
+	button [type="reset"] : hover{
+		background-color: whitesmoke;
+	}
+	@media screen and (max-width: 600px){
+		body{
+			padding: 100px;
+		} 
+		form{
+			padding: 20px
+		}
+		.container{
+			padding: 20px;
+		}
+	    button {
+		width: 100%;
+		margin: 5px 0;
+	    }
+	}
+
+
+
+</style>
+
+</head>
+
+	
+<body>
+
+    <h2>Animal Rescue Volunteer Complaint Form</h2>
+
+    <p class="description">
+        We value your feedback and concerns.
+    </p>
+
+    <p class="description">
+        Please complete this form to submit any complaints
+        regarding our Animal Rescue Centre, volunteer
+        membership, animal care or activities.
+    </p>
+
+    <div class="container">
+
+        <form action="mailto:hadirahrawiah8@gmail.com"
+        method="post" enctype="text/plain">
+
+            <!-- PERSONAL INFORMATION -->
+
+            <label>Volunteer Name:</label>
+            <input type="text" name="volunteer_name"
+                placeholder="Enter your full name" required>
+
+            <label>Email Address:</label>
+            <input type="email" name="email"
+                placeholder="Enter your email" required>
+
+            <label>Phone Number:</label>
+            <input type="text" name="phone"
+                placeholder="Enter your phone number">
+
+            <label>Membership ID:</label>
+            <input type="text" name="membership_id"
+                placeholder="Enter your membership ID">
+
+            <!-- COMPLAINT INFORMATION -->
+
+            <label>Complaint Category:</label>
+
+            <select name="category" required>
+                <option value="">-- Select Category --</option>
+                <option value="Animal Care">Animal Care and Welfare</option>
+                <option value="Volunteer Management">Volunteer Management</option>
+                <option value="Shelter Facilities">Shelter Facilities</option>
+                <option value="Volunteer Activities">Volunteer Activities</option>
+                <option value="Staff Service">Staff and Coordinator Service</option>
+                <option value="Membership">Membership Issues</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <label>Date of Incident:</label>
+            <input type="date" name="incident_date">
+
+            <label>Complaint Priority:</label>
+
+            <div class="options">
+
+                <input type="radio" name="priority"
+                    value="Low" id="low">
+                <label for="low">Low</label>
+
+                <input type="radio" name="priority"
+                    value="Medium" id="medium">
+                <label for="medium">Medium</label>
+
+                <input type="radio" name="priority"
+                    value="High" id="high">
+                <label for="high">High</label>
+
+            </div>
+
+            <!-- COMPLAINT DESCRIPTION -->
+
+            <label>Complaint Description:</label>
+
+            <textarea name="complaint"
+                rows="5"
+                placeholder="Describe your complaint in detail..."
+                required></textarea>
+
+            <label>Where did the incident happen?</label>
+
+            <select name="location">
+                <option value="">-- Select Location --</option>
+                <option value="Animal Shelter">Animal Shelter</option>
+                <option value="Animal Care Area">Animal Care Area</option>
+                <option value="Adoption Centre">Adoption Centre</option>
+                <option value="Volunteer Programme">Volunteer Programme</option>
+                <option value="Online Platform">Online Platform</option>
+                <option value="Others">Others</option>
+            </select>
+
+            <!-- EXPECTED RESOLUTION -->
+
+            <label>Expected Resolution:</label>
+
+            <div class="options">
+
+                <input type="checkbox" name="resolution"
+                       value="Investigation" id="investigation">
+                <label for="investigation">Further Investigation</label><br>
+
+                <input type="checkbox" name="resolution"
+                       value="Improvement" id="improvement">
+                <label for="improvement">Improvement of Services</label><br>
+
+                <input type="checkbox" name="resolution"
+                       value="Explanation" id="explanation">
+                <label for="explanation">Explanation</label><br>
+
+                <input type="checkbox" name="resolution"
+                       value="Meeting" id="meeting">
+                <label for="meeting">Meeting with Coordinator</label><br>
+
+                <input type="checkbox" name="resolution"
+                       value="Other" id="other">
+                <label for="other">Other</label>
+
+            </div>
+
+            <label>Additional Comments:</label>
+
+            <textarea name="comments"
+                rows="3"
+                placeholder="Any additional information or suggestions?">
+            </textarea><br></br>
+
+            <!-- DECLARATION -->
+
+            <div class="options">
+
+                <input type="checkbox" name="confirmation"
+                    value="Confirmed" id="confirmation" required>
+
+                <label for="confirmation">
+                    I confirm that the information provided
+                    in this complaint form is true and accurate.
+                </label><br></br>
+
+            </div>
+
+            <!-- BUTTONS -->
+
+            <button type="submit">
+                Submit Complaint
+            </button>
+
+            <button type="reset">
+                Clear Form
+            </button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

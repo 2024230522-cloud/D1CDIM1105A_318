@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+ 	<meta charset="utf-8">
+ 	<meta name="viewport"content="width=device, initial-scale=1">
+ 	<title>Animal Rescue</title>
+<style>
+
+	h1{
+		text-align: center;
+        font-size: 27px;
+	}
+	body{
+		font-family: arial, sans-serif;
+		background-color: whitesmoke;
+		margin: 0;
+		padding: 30px;
+	}
+	form{
+		background-color: dimgrey;
+		max-width: 500px;
+		margin: 20px auto;
+		padding: 30px;
+		border-radius: 12px;
+		box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	}
+	h2{
+		text-align: center;
+		color: ghostwhite;
+		margin-bottom: 25px;
+	}
+    .description{
+        text-align: center;
+        color: solid grey;
+        font-size: 12px;
+        margin-bottom: 25px;
+    }    
+	label{
+		font-weight: bold;
+		color: whitesmoke;
+		display: inline-block;
+		margin-bottom: 8px;
+	}
+	input[type="text"],
+	input[type="email"],
+    input[type="tel"],
+	input[type="number"],
+	select,
+	textarea{
+		width: 100%;
+		padding: 12px;
+		margin-top: 5px;
+		border: 1px solid lightgray;
+		border-radius: 6px;
+		box-sizing: border-box;
+		font-size: 14px;
+	}
+	textarea {
+		resize: vertical;
+	}
+	input[type="radio"]{
+		margin-right: 6px;
+		accent-color: floralwhite;
+	}
+	input: focus,
+	select: focus,
+	textarea: focus{
+		outline: none;
+		border-color: saddlebrown;
+		box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+	}
+	button{
+		padding: 12px 20px;
+		border: none;
+		border-radius: 6px;
+		cursor: pointer;
+		font-size: 14px;
+		font-weight: bold;
+		margin-top: 15px;
+	}
+	button [type="submit"]{
+		background-color: whitesmoke;
+		color: white;
+	}
+	button [type="submit"] : hover{
+		background-color: whitesmoke;
+	}
+	button [type="reset"] {
+		background-color: whitesmoke;
+		color: white;
+		margin-left: 8px;
+	}
+	button [type="reset"] : hover{
+		background-color: whitesmoke;
+	}
+	@media screen and (max-width: 600px){
+		body{
+			padding: 100px;
+		} 
+		form{
+			padding: 20px
+		}
+	    button {
+		width: 100%;
+		margin: 5px 0;
+	    }
+	}
+    .option {
+        color: lightgray;
+        font-size: 13px;
+    }
+
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Volunteer Membership Registration Form</h1>
+
+<p class="description">
+        <i>Join our Animal Rescue Centre and help us protect,
+        care for and save animals in need.</i></p>
+        <p class="description"><b>Your kindness can make a difference!</b>
+    </p>
+
+
+<form action="mailto:hadirahrawiah8@gmail.com" method="post" enctype="text/plain">
+
+    <!-- PERSONAL INFORMATION -->
+
+    <label>Full Name:</label><br>
+    <input type="text" name="volunteer_name"
+    placeholder="Enter your full name" required>
+    <br><br>
+
+    <label>Email Address:</label><br>
+    <input type="email" name="email"
+    placeholder="Enter your email address" required>
+    <br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone"
+    placeholder="Enter your phone number" required>
+    <br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age"
+    min="16" max="100" placeholder="Enter your age" required>
+    <br><br>
+
+    <label>Gender:</label><br>
+
+    <div class="option">
+        <input type="radio" name="gender" value="Male" required> Male
+    </div>
+
+    <div class="option">
+        <input type="radio" name="gender" value="Female"> Female
+    </div>
+
+    <div class="option">
+        <input type="radio" name="gender" value="Prefer not to say">
+        Prefer not to say
+    </div>
+
+    <br>
+
+    <!-- VOLUNTEER INFORMATION -->
+
+    <label>Occupation:</label><br>
+    <select name="occupation" required>
+        <option value="">-- Select Occupation --</option>
+        <option value="Student">Student</option>
+        <option value="Working Adult">Working Adult</option>
+        <option value="Self-employed">Self-employed</option>
+        <option value="Unemployed">Unemployed</option>
+        <option value="Retired">Retired</option>
+        <option value="Other">Other</option>
+    </select>
+    <br><br>
+
+    <label>Have you volunteered at an animal shelter before?</label>
+
+    <div class="option">
+        <input type="radio" name="experience" value="Yes" required> Yes
+    </div>
+
+    <div class="option">
+        <input type="radio" name="experience" value="No"> No
+    </div>
+
+    <br>
+
+    <label>Which volunteer activities are you interested in?</label>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Feeding Animals">
+        Feeding Animals
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Cleaning">
+        Cleaning Animal Areas
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Grooming">
+        Bathing and Grooming
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Walking Dogs">
+        Walking and Exercising Dogs
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Rescue">
+        Assisting in Animal Rescue
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Adoption">
+        Helping with Adoption Programmes
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="activities" value="Fundraising">
+        Fundraising and Donations
+    </div>
+
+    <br>
+
+    <label>How often can you volunteer?</label><br>
+    <select name="availability" required>
+        <option value="">-- Select Availability --</option>
+        <option value="Every day">Every day</option>
+        <option value="Once a week">Once a week</option>
+        <option value="Twice a week">Twice a week</option>
+        <option value="Weekends only">Weekends only</option>
+        <option value="Once a month">Once a month</option>
+    </select>
+    <br><br>
+
+    <label>Are you willing to attend volunteer training?</label>
+
+    <div class="option">
+        <input type="radio" name="training" value="Yes" required> Yes
+    </div>
+
+    <div class="option">
+        <input type="radio" name="training" value="No"> No
+    </div>
+
+    <br>
+
+    <!-- FEEDBACK SECTION -->
+
+    <label>Why do you want to join our Animal Rescue Centre?</label><br>
+    <textarea name="reason" rows="4"
+    placeholder="Share your reasons..." required></textarea>
+    <br><br>
+
+    <label>Do you have any suggestions to improve our centre?</label><br>
+    <textarea name="suggestions" rows="4"
+    placeholder="Enter your feedback here..."></textarea>
+    <br><br>
+
+    <label>Additional Remarks:</label><br>
+    <textarea name="remarks" rows="4"
+    placeholder="Any additional comments or information?"></textarea>
+    <br><br>
+
+    <!-- DECLARATION -->
+
+    <div class="option">
+        <input type="checkbox" name="agreement"
+        value="Agreed" required>
+        I agree to follow the rules and guidelines
+        of the Animal Rescue Centre.
+    </div>
+
+    <div class="option">
+        <input type="checkbox" name="contact_permission"
+        value="Yes" required>
+        I agree to be contacted regarding volunteer
+        activities and membership updates.
+    </div>
+
+    <br>
+
+    <button type="submit">Submit Registration</button>
+    <button type="reset">Clear Form</button>
+
+</form>
+
+</body>
+</html>
